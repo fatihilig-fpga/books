@@ -1,5 +1,15 @@
 # FPGA Design with VHDL – Volume 1
 
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0HTR9CR31">
+    <img src="images/cover_small.jpg" alt="FPGA Design with VHDL – Volume 1 book cover" width="220">
+  </a>
+  <br>
+  <a href="https://www.amazon.com/dp/B0HTR9CR31">
+    <img src="images/amazon_button.png" alt="Get the Kindle eBook on Amazon" width="320">
+  </a>
+</p>
+
 ## Official Source Code Repository
 
 Welcome to the official GitHub repository for **FPGA Design with VHDL – Volume 1**, written by **Fatih Ilig**.
